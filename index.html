@@ -1,0 +1,835 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lokendra Sawle Coaching Classes | Sant Nagar, Indore | MP Coaching Rules 2026 Compliant</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Noto Sans Devanagari for clean English/Hindi readability -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'Noto Sans Devanagari', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            800: '#1e3a5f',
+                            900: '#0f2540',
+                            950: '#09182b',
+                        },
+                        saffron: {
+                            500: '#f59e0b',
+                            600: '#d97706',
+                            700: '#b45309',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Top Compliance Announcement Bar -->
+    <div class="bg-navy-950 text-slate-200 text-xs sm:text-sm py-2 px-4 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+            <div class="flex items-center gap-2">
+                <span class="inline-flex items-center gap-1.5 bg-amber-500/20 text-amber-300 border border-amber-500/30 px-2.5 py-0.5 rounded-full font-medium text-xs">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    MP Coaching Rules 2026
+                </span>
+                <span>Public Mandatory Disclosure Portal &mdash; Registration Applied / Under Compliance</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <a href="tel:9713041869" class="hover:text-amber-400 transition-colors flex items-center gap-1.5 font-medium">
+                    <i class="fa-solid fa-phone text-amber-400"></i> +91 97130 41869
+                </a>
+                <a href="https://wa.me/919713041869?text=Namaste%20Sir,%20I%20want%20to%20enquire%20about%20admission%20at%20Lokendra%20Sawle%20Coaching%20Classes." target="_blank" rel="noopener" class="hover:text-emerald-400 transition-colors flex items-center gap-1.5 font-medium">
+                    <i class="fa-brands fa-whatsapp text-emerald-400"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation Bar -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16 sm:h-20">
+                <!-- Brand Logo & Name -->
+                <a href="#home" class="flex items-center gap-3 group">
+                    <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shadow-md group-hover:bg-navy-800 transition-colors">
+                        <i class="fa-solid fa-graduation-cap text-xl sm:text-2xl"></i>
+                    </div>
+                    <div>
+                        <div class="text-base sm:text-lg font-extrabold text-navy-900 leading-tight">
+                            Lokendra Sawle
+                        </div>
+                        <div class="text-xs sm:text-sm font-semibold text-saffron-600 leading-tight">
+                            Coaching Classes
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-slate-600">
+                    <a href="#compliance" class="hover:text-navy-900 transition-colors">About & Compliance</a>
+                    <a href="#courses" class="hover:text-navy-900 transition-colors">Courses & Fees</a>
+                    <a href="#refund" class="hover:text-navy-900 transition-colors">Refund Policy</a>
+                    <a href="#faculty" class="hover:text-navy-900 transition-colors">Faculty</a>
+                    <a href="#facilities" class="hover:text-navy-900 transition-colors">Safety & Facilities</a>
+                    <a href="#contact" class="hover:text-navy-900 transition-colors">Contact</a>
+                    <button onclick="openEnquiryModal()" class="bg-navy-900 hover:bg-navy-800 text-white px-5 py-2.5 rounded-xl transition-all shadow-sm flex items-center gap-2">
+                        <i class="fa-solid fa-pen-to-square text-amber-400"></i> Enquiry
+                    </button>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 focus:outline-none">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-200 px-4 pt-3 pb-5 space-y-2 shadow-lg">
+            <a href="#compliance" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 mobile-link">About & Compliance</a>
+            <a href="#courses" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 mobile-link">Courses & Fees</a>
+            <a href="#refund" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 mobile-link">Refund Policy</a>
+            <a href="#faculty" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 mobile-link">Faculty</a>
+            <a href="#facilities" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 mobile-link">Safety & Facilities</a>
+            <a href="#contact" class="block px-3 py-2.5 rounded-lg text-sm font-semibold text-slate-700 hover:bg-slate-100 mobile-link">Contact & Grievance</a>
+            <button onclick="openEnquiryModal()" class="w-full mt-2 bg-navy-900 text-white px-4 py-3 rounded-xl font-semibold text-sm flex items-center justify-center gap-2">
+                <i class="fa-solid fa-pen-to-square text-amber-400"></i> Admission Enquiry
+            </button>
+        </div>
+    </header>
+
+    <!-- 1. Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden">
+        <!-- Decorative subtle background pattern -->
+        <div class="absolute inset-0 opacity-10 pointer-events-none" style="background-image: radial-gradient(#f59e0b 1px, transparent 1px); background-size: 28px 28px;"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <!-- Badges -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2.5">
+                        <span class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            Admissions Open 2026&ndash;27
+                        </span>
+                        <span class="inline-flex items-center gap-1.5 bg-amber-500/20 text-amber-300 border border-amber-400/30 px-3.5 py-1.5 rounded-full text-xs sm:text-sm font-semibold">
+                            <i class="fa-solid fa-certificate"></i>
+                            Under MP Coaching Rules 2026
+                        </span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
+                        Lokendra Sawle <span class="text-amber-400 block sm:inline">Coaching Classes</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        Quality, transparent, and student-first education in Sant Nagar, Indore. Empowering students with strong academic concepts, disciplined guidance, and a safe, stress-free learning environment.
+                    </p>
+
+                    <div class="flex items-center justify-center lg:justify-start gap-2 text-slate-300 text-sm sm:text-base">
+                        <i class="fa-solid fa-location-dot text-amber-400"></i>
+                        <span>Sant Nagar Ave, Sant Nagar, Indore, Madhya Pradesh 452001</span>
+                    </div>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="flex flex-col sm:flex-row justify-center lg:justify-start gap-3.5 pt-2">
+                        <a href="tel:9713041869" class="inline-flex items-center justify-center gap-2.5 bg-amber-500 hover:bg-amber-600 text-navy-950 font-bold px-7 py-3.5 rounded-xl shadow-lg shadow-amber-500/20 transition-all text-base">
+                            <i class="fa-solid fa-phone-volume"></i>
+                            Call Now: 9713041869
+                        </a>
+                        <a href="https://wa.me/919713041869?text=Namaste%20Sir,%20I%20would%20like%20details%20about%20courses%20and%20fees%20at%20Lokendra%20Sawle%20Coaching%20Classes." target="_blank" rel="noopener" class="inline-flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-7 py-3.5 rounded-xl shadow-lg transition-all text-base">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            WhatsApp Us
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Side Quick Compliance Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 sm:p-7 shadow-2xl space-y-5">
+                        <div class="flex items-center justify-between border-b border-white/15 pb-4">
+                            <div>
+                                <h2 class="text-lg font-bold text-white">Registration Status</h2>
+                                <p class="text-xs text-slate-300 mt-0.5">MP Coaching Centres Rules, 2026</p>
+                            </div>
+                            <span class="bg-amber-500 text-navy-950 text-xs font-extrabold px-3 py-1 rounded-lg uppercase tracking-wide">
+                                Applied
+                            </span>
+                        </div>
+                        
+                        <ul class="space-y-3.5 text-sm text-slate-200">
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>Admission Policy:</strong> Test basis par admission liya jayega (Admission is strictly based on entrance test).</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>Class Limit:</strong> Maximum 5 hours/day, outside regular school timings.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>Transparency:</strong> Published fee structure, exit/refund policy &amp; faculty details.</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fa-solid fa-circle-check text-amber-400 mt-0.5"></i>
+                                <span><strong>Application No.:</strong> <span class="text-amber-300 font-mono">[Update After Submission]</span></span>
+                            </li>
+                        </ul>
+
+                        <div class="pt-2">
+                            <a href="#courses" class="w-full inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold py-2.5 px-4 rounded-xl text-sm transition-colors">
+                                View Courses &amp; Fee Structure <i class="fa-solid fa-arrow-down text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. About & Mandatory Compliance Information -->
+    <section id="compliance" class="py-16 sm:py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-saffron-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Mandatory Disclosure</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    About &amp; Compliance Details
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Committed to complete transparency under the Madhya Pradesh Coaching Centres (Registration and Regulation) Rules, 2026.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-ruler-combined text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Classroom Area &amp; Capacity</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Total Classroom Area: <strong class="text-navy-900">600 sq. ft.</strong><br>
+                        Maximum Batch Capacity: <strong class="text-navy-900">30 Students</strong><br>
+                        Spacious seating maintaining healthy ventilation and minimum space per student.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-clock text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Maximum 5 Hours/Day Limit</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        No student is required to attend coaching classes for more than <strong>5 hours in a single day</strong>. All batches are scheduled strictly <strong>outside regular school hours</strong> so school attendance is never affected.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-user-check text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Enrollment &amp; Admission Policy</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        <strong>Test basis par admission liya jayega</strong> (Admission is strictly based on entrance test). This ensures balanced batches and focused academic guidance for every student.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-calendar-check text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Weekly Off &amp; Balanced Schedule</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        <strong>Sunday is a mandatory Weekly Off</strong> for both students and faculty to prevent academic burnout, encourage self-study, and support family &amp; recreational time.
+                    </p>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-scale-balanced text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Ethical &amp; Honest Practices</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        We strictly prohibit misleading promises, fake rank guarantees, or high-pressure marketing. Every prospectus and fee detail is shared clearly before admission.
+                    </p>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-6 hover:shadow-md transition-shadow">
+                    <div class="w-12 h-12 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center mb-4">
+                        <i class="fa-solid fa-building-shield text-xl"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-navy-900 mb-2">Safe Learning Environment</h3>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        Zero-tolerance policy against bullying, harassment, or discrimination. Regular parent feedback and a dedicated Grievance Redressal Officer ensure student safety.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Courses, Batch Timings & Fee Structure -->
+    <section id="courses" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+                <div>
+                    <span class="text-saffron-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Transparent Academics</span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                        Courses, Timings &amp; Fee Structure
+                    </h2>
+                    <p class="text-slate-600 mt-2 text-sm sm:text-base max-w-2xl">
+                        All MP Board batches run strictly outside regular school hours with a cap on maximum batch size.
+                    </p>
+                </div>
+                <button onclick="openEnquiryModal()" class="self-start md:self-auto bg-saffron-500 hover:bg-saffron-600 text-navy-950 font-bold px-5 py-2.5 rounded-xl text-sm transition-colors shadow-sm flex items-center gap-2">
+                    <i class="fa-solid fa-file-invoice"></i> Request Fee Prospectus
+                </button>
+            </div>
+
+            <!-- Responsive Table Wrapper -->
+            <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse min-w-[680px]">
+                        <thead>
+                            <tr class="bg-navy-900 text-white text-xs sm:text-sm uppercase tracking-wider">
+                                <th class="px-6 py-4 font-bold">Course / Program Name</th>
+                                <th class="px-6 py-4 font-bold">Duration</th>
+                                <th class="px-6 py-4 font-bold">Batch Timing (Mon&ndash;Sat)</th>
+                                <th class="px-6 py-4 font-bold">Total Course Fee (₹)</th>
+                                <th class="px-6 py-4 font-bold text-center">Max Batch Size</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-sm text-slate-700">
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-navy-900">
+                                    Class 10th (MP Board)
+                                </td>
+                                <td class="px-6 py-4">June to February</td>
+                                <td class="px-6 py-4">
+                                    <span class="inline-flex items-center gap-1.5 bg-blue-50 text-blue-800 border border-blue-200 px-2.5 py-1 rounded-lg text-xs font-semibold">
+                                        <i class="fa-regular fa-sun"></i> 2:30 PM &ndash; 4:00 PM
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4 font-bold text-navy-900">₹6,000 / Yearly</td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full font-semibold text-xs">30 Students</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-navy-900">
+                                    Class 12th (MP Board)
+                                </td>
+                                <td class="px-6 py-4">June to February</td>
+                                <td class="px-6 py-4">
+                                    <span class="inline-flex items-center gap-1.5 bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-lg text-xs font-semibold">
+                                        <i class="fa-regular fa-sun"></i> 4:00 PM &ndash; 6:00 PM
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4 font-bold text-navy-900">₹10,000 / Yearly</td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full font-semibold text-xs">30 Students</span>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-slate-50 transition-colors">
+                                <td class="px-6 py-4 font-bold text-navy-900">
+                                    Class 11th (MP Board)
+                                </td>
+                                <td class="px-6 py-4">June to February</td>
+                                <td class="px-6 py-4">
+                                    <span class="inline-flex items-center gap-1.5 bg-amber-50 text-amber-800 border border-amber-200 px-2.5 py-1 rounded-lg text-xs font-semibold">
+                                        <i class="fa-regular fa-moon"></i> 6:00 PM &ndash; 7:30 PM
+                                    </span>
+                                </td>
+                                <td class="px-6 py-4 font-bold text-navy-900">₹8,000 / Yearly</td>
+                                <td class="px-6 py-4 text-center">
+                                    <span class="bg-slate-100 text-slate-800 px-3 py-1 rounded-full font-semibold text-xs">20 Students</span>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="bg-slate-100 px-6 py-3 text-xs text-slate-600 flex flex-wrap items-center justify-between gap-2 border-t border-slate-200">
+                    <span><i class="fa-solid fa-circle-info text-navy-900 mr-1"></i> Fees shown above are inclusive of study material/regular tests unless specified separately. No hidden charges.</span>
+                    <span class="font-semibold text-navy-900">Weekly Off: Every Sunday</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Fee Refund & Exit Policy -->
+    <section id="refund" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-navy-900 text-white rounded-3xl p-7 sm:p-10 shadow-xl">
+                <div class="flex flex-col sm:flex-row sm:items-center gap-4 mb-6 pb-6 border-b border-white/15">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-500 text-navy-950 flex items-center justify-center shrink-0">
+                        <i class="fa-solid fa-rotate-left text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Mandatory Transparency Policy</span>
+                        <h2 class="text-2xl sm:text-3xl font-extrabold">Fee Refund &amp; Exit Policy</h2>
+                    </div>
+                </div>
+
+                <div class="space-y-4 text-sm sm:text-base text-slate-200 leading-relaxed">
+                    <p>
+                        In accordance with the <strong>Madhya Pradesh Coaching Centres (Registration and Regulation) Rules, 2026</strong>, Lokendra Sawle Coaching Classes maintains a fair, student-friendly exit and fee refund policy:
+                    </p>
+                    <ul class="space-y-3 pt-2">
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                            <span><strong>Pro-Rata Refund on Exit:</strong> If a student withdraws from a course midway, the tuition fee for the remaining/unavailed period will be refunded on a <strong>pro-rata basis within 10 working days</strong> of receiving a written withdrawal application.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                            <span><strong>Full Receipt Issuance:</strong> Proper fee receipts are issued for every payment made (Cash / UPI / Bank Transfer).</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                            <span><strong>No Arbitrary Deductions:</strong> Any reasonable administrative or actual study-material cost (if already provided) will be clearly disclosed in the admission form beforehand.</span>
+                        </li>
+                        <li class="flex items-start gap-3">
+                            <i class="fa-solid fa-check text-amber-400 mt-1"></i>
+                            <span><strong>Easy Withdrawal Process:</strong> Students or parents may submit a simple exit request at the coaching office near Government School, Ganesh Nagar, or email/WhatsApp us for acknowledgement.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Faculty & Tutor Profiles -->
+    <section id="faculty" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-saffron-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Qualified Mentors</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Faculty &amp; Tutor Profiles
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    All tutors meet the mandatory minimum qualification criteria (Bachelor's degree / Graduation or higher) as prescribed under MP Coaching Rules 2026.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Tutor 1: Lokendra Sir -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-16 h-16 rounded-2xl bg-navy-900 text-amber-400 flex items-center justify-center text-2xl font-extrabold shadow-inner">
+                            LS
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-navy-900">Lokendra Sir</h3>
+                            <span class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-0.5 rounded-full mt-1">Founder &amp; Director</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5 text-sm text-slate-600 border-t border-slate-100 pt-4">
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Qualification:</span>
+                            <span class="font-semibold text-navy-900 text-right">B.Sc.</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Subject:</span>
+                            <span class="font-semibold text-navy-900 text-right">Mathematics (Maths)</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Experience:</span>
+                            <span class="font-semibold text-navy-900 text-right">5+ Years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tutor 2: Aniket Dwivedi -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-16 h-16 rounded-2xl bg-slate-100 text-navy-900 flex items-center justify-center text-2xl font-extrabold border border-slate-200">
+                            AD
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-navy-900">Aniket Dwivedi</h3>
+                            <span class="inline-block bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-0.5 rounded-full mt-1">Senior Faculty</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5 text-sm text-slate-600 border-t border-slate-100 pt-4">
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Qualification:</span>
+                            <span class="font-semibold text-navy-900 text-right">B.Sc. &amp; M.Sc. (Maths &amp; CS)</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Experience:</span>
+                            <span class="font-semibold text-navy-900 text-right">3+ Years</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tutor 3: Arpit Patidar -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+                    <div class="flex items-center gap-4 mb-5">
+                        <div class="w-16 h-16 rounded-2xl bg-slate-100 text-navy-900 flex items-center justify-center text-2xl font-extrabold border border-slate-200">
+                            AP
+                        </div>
+                        <div>
+                            <h3 class="text-lg font-extrabold text-navy-900">Arpit Patidar</h3>
+                            <span class="inline-block bg-slate-100 text-slate-700 text-xs font-bold px-2.5 py-0.5 rounded-full mt-1">Faculty Member</span>
+                        </div>
+                    </div>
+                    <div class="space-y-2.5 text-sm text-slate-600 border-t border-slate-100 pt-4">
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Qualification:</span>
+                            <span class="font-semibold text-navy-900 text-right">B.Sc., M.Sc. &amp; NET Qualified</span>
+                        </div>
+                        <div class="flex justify-between gap-2">
+                            <span class="text-slate-500">Experience:</span>
+                            <span class="font-semibold text-navy-900 text-right">3+ Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Safety, Infrastructure & Student Welfare Facilities -->
+    <section id="facilities" class="py-16 sm:py-20 bg-white border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-saffron-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Student Safety First</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Safety, Infrastructure &amp; Welfare Facilities
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Essential health, safety, and inclusive amenities available at our Sant Nagar, Indore campus.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6">
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-blue-100 text-navy-900 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-video"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">CCTV Surveillance</h3>
+                    <p class="text-xs text-slate-600 mt-1">Monitored entry &amp; classroom zones for student safety.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-red-100 text-red-700 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-fire-extinguisher"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">Fire Safety</h3>
+                    <p class="text-xs text-slate-600 mt-1">Equipped with fire extinguishers &amp; clear emergency exit.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-emerald-100 text-emerald-700 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-kit-medical"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">First-Aid Kit</h3>
+                    <p class="text-xs text-slate-600 mt-1">Ready medical first-aid box available on premises.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-cyan-100 text-cyan-700 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-droplet"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">Safe Drinking Water</h3>
+                    <p class="text-xs text-slate-600 mt-1">Clean &amp; hygienic drinking water facility for students.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-indigo-100 text-indigo-700 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-restroom"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">Separate Washrooms</h3>
+                    <p class="text-xs text-slate-600 mt-1">Clean, separate toilet facilities for boys and girls.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-wheelchair"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">Divyang-Friendly</h3>
+                    <p class="text-xs text-slate-600 mt-1">Accessible entry and supportive seating arrangement.</p>
+                </div>
+
+                <div class="bg-slate-50 border border-slate-200 rounded-2xl p-5 text-center hover:border-amber-400 transition-colors col-span-2 lg:col-span-2">
+                    <div class="w-12 h-12 mx-auto rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center text-xl mb-3">
+                        <i class="fa-solid fa-heart-pulse"></i>
+                    </div>
+                    <h3 class="font-bold text-navy-900 text-sm sm:text-base">Mental Health &amp; Career Counselling</h3>
+                    <p class="text-xs text-slate-600 mt-1 max-w-md mx-auto">Regular motivation sessions, stress-management guidance, and career counselling support access for students and parents.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Campus & Classroom Photos -->
+    <section id="gallery" class="py-16 sm:py-20 bg-slate-50 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-saffron-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Campus Glimpses</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                    Classroom &amp; Campus Photos
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Place these three image files in the same folder as this HTML file so they display on your website.
+                </p>
+            </div>
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="Screenshot 2026-12-28 142253.jpg" alt="Lokendra Sawle Coaching Classes classroom students" class="w-full h-56 object-cover">
+                    <div class="p-4 text-sm font-semibold text-navy-900">Interactive Classroom Batch</div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="Screenshot 2026-12-28 142313.jpg" alt="Lokendra Sawle Coaching Classes faculty and students" class="w-full h-56 object-cover">
+                    <div class="p-4 text-sm font-semibold text-navy-900">Faculty &amp; Student Session</div>
+                </div>
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <img src="Screenshot 2026-12-28 142344.jpg" alt="Lokendra Sawle Coaching Classes building exterior" class="w-full h-56 object-cover">
+                    <div class="p-4 text-sm font-semibold text-navy-900">Coaching Centre Front View</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Grievance Redressal & Contact Section -->
+    <section id="contact" class="py-16 sm:py-20 bg-slate-100 border-t border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10">
+                <!-- Left Info Column -->
+                <div class="lg:col-span-6 space-y-6">
+                    <div>
+                        <span class="text-saffron-600 font-bold text-xs sm:text-sm uppercase tracking-wider">Reach Us &amp; Support</span>
+                        <h2 class="text-2xl sm:text-4xl font-extrabold text-navy-900 mt-2">
+                            Contact &amp; Grievance Redressal
+                        </h2>
+                        <p class="text-slate-600 mt-2 text-sm sm:text-base">
+                            Have questions about admissions, batches, fees, or want to raise a concern? Contact our campus directly.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="bg-white border border-slate-200 rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-location-dot text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900">Campus Address</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">Sant Nagar Ave, Sant Nagar, Indore, Madhya Pradesh 452001</p>
+                                <a href="https://www.google.com/maps/search/?api=1&query=Sant+Nagar+Ave,+Sant+Nagar,+Indore,+Madhya+Pradesh+452001" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 text-xs font-bold text-saffron-600 hover:underline mt-1.5">
+                                    <i class="fa-solid fa-map-location-dot"></i> View on Google Maps
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-slate-200 rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-phone text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900">Phone &amp; WhatsApp</h3>
+                                <p class="text-sm text-slate-600 mt-0.5">
+                                    <a href="tel:9713041869" class="text-navy-900 font-bold hover:text-saffron-600">+91 97130 41869</a>
+                                    &nbsp;&bull;&nbsp;
+                                    <a href="https://wa.me/919713041869" target="_blank" rel="noopener" class="text-emerald-700 font-semibold hover:underline">Chat on WhatsApp</a>
+                                </p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white border border-slate-200 rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-navy-900 text-amber-400 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-envelope text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900">Official Email</h3>
+                                <p class="text-sm text-slate-600 mt-0.5"><a href="mailto:l.s.coachingclasses@gmail.com" class="text-navy-900 font-semibold hover:text-saffron-600">l.s.coachingclasses@gmail.com</a></p>
+                            </div>
+                        </div>
+
+                        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-5 flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-amber-500 text-navy-950 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-user-shield text-lg"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-navy-900">Nodal / Grievance Redressal Officer</h3>
+                                <p class="text-sm text-slate-700 mt-0.5">
+                                    <strong>Name:</strong> Lokendra Sawle<br>
+                                    <strong>Direct Contact:</strong> <a href="tel:9713041869" class="font-semibold underline">9713041869</a><br>
+                                    <span class="text-xs text-slate-600">Students/parents may approach for any academic, safety, or fee-related grievance for prompt resolution.</span>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Enquiry Form -->
+                <div class="lg:col-span-6">
+                    <div class="bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-md">
+                        <h3 class="text-xl font-extrabold text-navy-900 mb-1">Request a Callback / Enquiry</h3>
+                        <p class="text-sm text-slate-500 mb-6">Fill out the details below and we will get back to you shortly.</p>
+
+                        <form id="contactForm" class="space-y-4">
+                            <div>
+                                <label for="studentName" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Student / Parent Name *</label>
+                                <input type="text" id="studentName" required placeholder="Enter full name" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900">
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="phone" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Mobile Number *</label>
+                                    <input type="tel" id="phone" required pattern="[0-9]{10}" placeholder="10-digit number" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900">
+                                </div>
+                                <div>
+                                    <label for="courseSelect" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Interested Course</label>
+                                    <select id="courseSelect" class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm bg-white focus:outline-none focus:ring-2 focus:ring-navy-900">
+                                        <option>Class 10th (MP Board)</option>
+                                        <option>Class 11th (MP Board)</option>
+                                        <option>Class 12th (MP Board)</option>
+                                        <option>General / Grievance Query</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="message" class="block text-xs font-bold text-slate-700 uppercase tracking-wide mb-1.5">Message (Optional)</label>
+                                <textarea id="message" rows="3" placeholder="Any specific question about timings or fees..." class="w-full px-4 py-3 rounded-xl border border-slate-300 text-sm focus:outline-none focus:ring-2 focus:ring-navy-900"></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-navy-900 hover:bg-navy-800 text-white font-bold py-3.5 rounded-xl transition-all shadow-md flex items-center justify-center gap-2">
+                                <i class="fa-brands fa-whatsapp text-emerald-400 text-lg"></i>
+                                Send Enquiry via WhatsApp
+                            </button>
+                            <p id="formFeedback" class="hidden text-center text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 rounded-xl p-3"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Footer -->
+    <footer class="bg-navy-950 text-slate-300 py-12 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8 pb-8 border-b border-navy-800">
+                <div>
+                    <div class="text-xl font-extrabold text-white">Lokendra Sawle <span class="text-amber-400">Coaching Classes</span></div>
+                    <p class="text-sm text-slate-400 mt-3 leading-relaxed">
+                        Sant Nagar Ave, Sant Nagar, Indore, Madhya Pradesh 452001<br>
+                        Contact: <a href="tel:9713041869" class="text-white hover:text-amber-400 font-semibold">9713041869</a>
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Quick Links</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#compliance" class="hover:text-amber-400 transition-colors">About &amp; Compliance</a></li>
+                        <li><a href="#courses" class="hover:text-amber-400 transition-colors">Courses &amp; Fee Structure</a></li>
+                        <li><a href="#refund" class="hover:text-amber-400 transition-colors">Fee Refund &amp; Exit Policy</a></li>
+                        <li><a href="#faculty" class="hover:text-amber-400 transition-colors">Faculty Profiles</a></li>
+                        <li><a href="#facilities" class="hover:text-amber-400 transition-colors">Safety &amp; Facilities</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-sm font-bold text-white uppercase tracking-wider mb-3">Mandatory Disclosure Note</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        This website serves as the public mandatory disclosure portal for Lokendra Sawle Coaching Classes in compliance with the Madhya Pradesh Coaching Centres (Registration and Regulation) Rules, 2026. All fee details, timings, and policies are kept transparent for students and parents.
+                    </p>
+                </div>
+            </div>
+
+            <div class="pt-6 text-center text-xs text-slate-500">
+                &copy; 2026 Lokendra Sawle Coaching Classes. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Quick Enquiry Modal -->
+    <div id="enquiryModal" class="hidden fixed inset-0 z-50 bg-navy-950/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-7 shadow-2xl relative animate-fade-in">
+            <button onclick="closeEnquiryModal()" aria-label="Close modal" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h3 class="text-xl font-extrabold text-navy-900">Quick Admission Enquiry</h3>
+            <p class="text-sm text-slate-500 mt-1 mb-5">Connect directly with Lokendra Sawle Coaching Classes.</p>
+
+            <div class="space-y-3">
+                <a href="tel:9713041869" class="w-full flex items-center justify-center gap-2.5 bg-navy-900 hover:bg-navy-800 text-white font-bold py-3.5 rounded-xl transition-colors">
+                    <i class="fa-solid fa-phone text-amber-400"></i> Call Now: 9713041869
+                </a>
+                <a href="https://wa.me/919713041869?text=Namaste%20Sir,%20I%20want%20to%20enquire%20about%20admission%20and%20fees." target="_blank" rel="noopener" class="w-full flex items-center justify-center gap-2.5 bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3.5 rounded-xl transition-colors">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp Message
+                </a>
+                <a href="#contact" onclick="closeEnquiryModal()" class="w-full flex items-center justify-center gap-2 bg-slate-100 hover:bg-slate-200 text-navy-900 font-semibold py-3 rounded-xl transition-colors text-sm">
+                    Fill Enquiry Form Instead
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript for Interactivity -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Enquiry Modal Functions
+        const enquiryModal = document.getElementById('enquiryModal');
+        function openEnquiryModal() {
+            enquiryModal.classList.remove('hidden');
+        }
+        function closeEnquiryModal() {
+            enquiryModal.classList.add('hidden');
+        }
+        enquiryModal.addEventListener('click', (e) => {
+            if (e.target === enquiryModal) closeEnquiryModal();
+        });
+
+        // Contact Form Submission -> Opens pre-filled WhatsApp message
+        const contactForm = document.getElementById('contactForm');
+        const formFeedback = document.getElementById('formFeedback');
+
+        contactForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('studentName').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            const course = document.getElementById('courseSelect').value;
+            const message = document.getElementById('message').value.trim();
+
+            const text = `Namaste Sir,%0AName: ${encodeURIComponent(name)}%0APhone: ${encodeURIComponent(phone)}%0ACourse: ${encodeURIComponent(course)}%0AMessage: ${encodeURIComponent(message || 'Please share admission & fee details.')}`;
+            const whatsappUrl = `https://wa.me/919713041869?text=${text}`;
+
+            formFeedback.textContent = 'Opening WhatsApp to send your enquiry...';
+            formFeedback.classList.remove('hidden');
+
+            window.open(whatsappUrl, '_blank', 'noopener');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
